@@ -87,7 +87,7 @@
 </div>
 
 {{-- Delete Confirmation Modal --}}
-<div id="delete-modal" class="hidden fixed inset-0 bg-black/50 z-50 flex items-end justify-center">
+<div id="delete-modal" class="hidden fixed inset-0 bg-black/50 z-[9999] flex items-end justify-center">
     <div class="bg-white rounded-t-3xl w-full max-w-md p-6 text-center">
         <h3 class="text-lg font-bold text-gray-900 mb-2">Are you sure to delete this from your watchlist?</h3>
         <p class="text-gray-500 text-sm mb-6">
