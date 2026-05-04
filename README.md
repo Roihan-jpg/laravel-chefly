@@ -104,10 +104,11 @@ Tidak ada akun demo bawaan — silakan register akun baru melalui aplikasi.
 
 ## Struktur Folder Penting
 
-app/Http/Controllers/     — Logic tiap fitur
-app/Models/               — Model database
-resources/views/          — Tampilan (Blade templates)
-database/migrations/      — Struktur tabel
-database/seeders/         — Data awal
-routes/web.php            — Semua URL route
-
+| Path                     | Deskripsi                    |
+|--------------------------|------------------------------|
+| app/Http/Controllers/    | Logic tiap fitur             |
+| app/Models/              | Model database               |
+| resources/views/         | Tampilan (Blade templates)   |
+| database/migrations/     | Struktur tabel               |
+| database/seeders/        | Data awal                    |
+| routes/web.php           | Semua URL route              |
